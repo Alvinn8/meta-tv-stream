@@ -52,3 +52,4 @@ function updateObjectFit() {
   preview.style.objectFit = selectedFit;
   viewUrlInput.value = location.href.replace('start.html', 'view.html') + '?fit=' + selectedFit;
 }
+updateObjectFit();
