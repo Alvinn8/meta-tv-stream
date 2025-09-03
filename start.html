@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Start Stream</title>
+  <script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input, button, select { 
+      padding: 10px 20px;
+      margin: 10px 5px;
+      font-size: 16px;
+      cursor: pointer;
+      border: 2px solid #007acc;
+      color: black;
+      border-radius: 5px;
+      width: 400px;
+      user-select: all;
+      margin-top: 0;
+    }
+    button:hover { background: #005a9a; }
+    #controls { margin-top: 20px; }
+    video {
+      background: black;
+      border: 2px solid red;
+    }
+  </style>
+</head>
+<body>
+  <h1>Start Live Stream</h1>
+  <video id="preview" autoplay playsinline muted width="480" height="270"></video>
+  <div id="controls">
+    <button id="start-stream">Start stream</button>
+    <select name="object-fit" id="object-fit">
+      <option value="contain">Contain</option>
+      <option value="cover">Cover</option>
+      <option value="fill">Fill</option>
+    </select>
+    <p>On META-TV, select "Link to website" and paste the following link:</p>
+    <input type="text" id="view-url" readonly>
+  </div>
+  <script src="start.js"></script>
+</body>
+</html>
